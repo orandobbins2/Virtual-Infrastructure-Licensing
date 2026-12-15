@@ -1,6 +1,6 @@
 # Virtual Infrastructure Licensing
 
-[Open the live demo](https://raw.githack.com/orandobbins2/Virtual-Infrastructure-Licensing/main/index.html)
+[Open the live demo](https://orandobbins2.github.io/Virtual-Infrastructure-Licensing/)
 
 How much Windows Server and SQL Server licensing would a hardware refresh require after applying licenses already owned?
 
