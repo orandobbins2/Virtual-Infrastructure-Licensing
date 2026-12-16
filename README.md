@@ -32,8 +32,6 @@ On **Environments**, filter **Decision** to **Stock switch**. For **node-07** in
 
 Across the four switches, the plan uses 58 additional Standard packs already owned and needs 10 fewer Datacenter packs. Picking the cheaper list price on each host would require $48,000 in Windows purchases. Using existing stock brings that to $16,000. This $32,000 difference compares two strategies for the same proposed fleet. It is separate from the $7,910 change between snapshots.
 
-![Four stock switches across the proposed hosts](Environments.png)
-
 ## Test a placement conflict
 
 1. Open a copy in Excel. On **Hosts**, find **node-05**. Its planned socket and core counts are both zero.
